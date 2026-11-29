@@ -1,0 +1,8 @@
+# your own data and outputs (examples/ is kept)
+/activities.csv
+/stats.json
+/copy.json
+/slides.html
+/out/
+/contact.png
+__pycache__/
